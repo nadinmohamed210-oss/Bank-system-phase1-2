@@ -1,0 +1,579 @@
+﻿  Bank System.cpp
+C:\Users\user\source\repos\Bank System\Bank System\Parser.h(56,21): error C3646: 'parseToEmployee': unknown override specifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Parser.h(56,37): error C2275: 'std::string': expected an expression instead of a type
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Parser.h(56,44): error C2146: syntax error: missing ')' before identifier 'line'
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Parser.h(57,5): error C2334: unexpected token(s) preceding '{'; skipping apparent function body
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Parser.h(70,18): error C3646: 'parseToAdmin': unknown override specifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Parser.h(70,31): error C2275: 'std::string': expected an expression instead of a type
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Parser.h(70,38): error C2146: syntax error: missing ')' before identifier 'line'
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Parser.h(71,5): error C2334: unexpected token(s) preceding '{'; skipping apparent function body
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(21,20): error C2065: 'Employee': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(21,13): error C2923: 'std::vector': 'Employee' is not a valid template type argument for parameter '_Ty'
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(21,20):
+      see declaration of 'Employee'
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(21,13): error C2976: 'std::vector': too few template arguments
+  (compiling source file 'Bank%20System.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(429,7):
+      see declaration of 'std::vector'
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(22,20): error C2065: 'Admin': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(22,13): error C2923: 'std::vector': 'Admin' is not a valid template type argument for parameter '_Ty'
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(22,20):
+      see declaration of 'Admin'
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(22,13): error C2976: 'std::vector': too few template arguments
+  (compiling source file 'Bank%20System.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(429,7):
+      see declaration of 'std::vector'
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(71,30): error C2061: syntax error: identifier 'Employee'
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(89,27): error C2061: syntax error: identifier 'Admin'
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(77,21): error C2065: 'e': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(78,20): error C2065: 'e': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(79,20): error C2065: 'e': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(80,20): error C2065: 'e': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(85,40): error C2065: 'e': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(85,9): error C2660: 'FilesHelper::saveLast': function does not take 1 arguments
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(25,17):
+      see declaration of 'FilesHelper::saveLast'
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(85,9):
+      while trying to match the argument list '(const char [19])'
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(95,21): error C2065: 'a': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(96,20): error C2065: 'a': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(97,20): error C2065: 'a': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(98,20): error C2065: 'a': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(103,37): error C2065: 'a': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(103,9): error C2660: 'FilesHelper::saveLast': function does not take 1 arguments
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(25,17):
+      see declaration of 'FilesHelper::saveLast'
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(103,9):
+      while trying to match the argument list '(const char [16])'
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(125,19): error C2662: 'void std::vector<_Ty,_Alloc>::clear(void) noexcept': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(125,9):
+      Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(125,9):
+      Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1765,23):
+      see declaration of 'std::vector<_Ty,_Alloc>::clear'
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(125,19):
+      while trying to match the argument list '()'
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(132,41): error C2039: 'parseToEmployee': is not a member of 'Parser'
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\user\source\repos\Bank System\Bank System\Parser.h(14,7):
+      see declaration of 'Parser'
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(132,41): error C3861: 'parseToEmployee': identifier not found
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(132,23): error C2663: 'std::vector<_Ty,_Alloc>::push_back': no overloaded function has valid conversion for 'this' pointer
+  (compiling source file 'Bank%20System.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(870,23):
+      could be 'void std::vector<_Ty,_Alloc>::push_back(_Ty &&)'
+          C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(132,23):
+          'void std::vector<_Ty,_Alloc>::push_back(_Ty &&)': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(132,13):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(132,13):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(866,23):
+      or       'void std::vector<_Ty,_Alloc>::push_back(const _Ty &)'
+          C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(132,23):
+          'void std::vector<_Ty,_Alloc>::push_back(const _Ty &)': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(132,13):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(132,13):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(132,23):
+      while trying to match the argument list '(unknown-type)'
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(141,16): error C2662: 'void std::vector<_Ty,_Alloc>::clear(void) noexcept': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(141,9):
+      Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(141,9):
+      Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1765,23):
+      see declaration of 'std::vector<_Ty,_Alloc>::clear'
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(141,16):
+      while trying to match the argument list '()'
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(148,38): error C2039: 'parseToAdmin': is not a member of 'Parser'
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\user\source\repos\Bank System\Bank System\Parser.h(14,7):
+      see declaration of 'Parser'
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(148,38): error C3861: 'parseToAdmin': identifier not found
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(148,20): error C2663: 'std::vector<_Ty,_Alloc>::push_back': no overloaded function has valid conversion for 'this' pointer
+  (compiling source file 'Bank%20System.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(870,23):
+      could be 'void std::vector<_Ty,_Alloc>::push_back(_Ty &&)'
+          C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(148,20):
+          'void std::vector<_Ty,_Alloc>::push_back(_Ty &&)': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(148,13):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(148,13):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(866,23):
+      or       'void std::vector<_Ty,_Alloc>::push_back(const _Ty &)'
+          C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(148,20):
+          'void std::vector<_Ty,_Alloc>::push_back(const _Ty &)': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(148,13):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(148,13):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(148,20):
+      while trying to match the argument list '(unknown-type)'
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(10,22): error C2504: 'Employee': base class undefined
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(43,22): error C2061: syntax error: identifier 'Employee'
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(50,13): error C2143: syntax error: missing ';' before '*'
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(50,5): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(51,5): error C2334: unexpected token(s) preceding '{'; skipping apparent function body
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(16,15): error C2614: 'Admin': illegal member initialization: 'Employee' is not a base or member
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(24,11): error C2614: 'Admin': illegal member initialization: 'Employee' is not a base or member
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(33,27): error C3861: 'getId': identifier not found
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(33,14): error C2593: 'operator <<' is ambiguous
+  (compiling source file 'Bank%20System.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(486,39):
+      could be 'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_streambuf<char,std::char_traits<char>> *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(454,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(const void *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(436,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long double)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(418,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(double)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(400,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(float)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(382,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned __int64)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(364,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(__int64)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(346,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned long)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(328,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(309,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned int)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(283,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(int)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(264,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned short)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(230,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(short)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(212,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(bool)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(206,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::ios_base &(__cdecl *)(std::ios_base &))'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(200,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ios<char,std::char_traits<char>> &(__cdecl *)(std::basic_ios<char,std::char_traits<char>> &))'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(195,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ostream<char,std::char_traits<char>> &(__cdecl *)(std::basic_ostream<char,std::char_traits<char>> &))'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(1088,32):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const std::error_code &)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(953,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,unsigned char)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(947,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const unsigned char *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(942,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,signed char)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(936,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const signed char *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(819,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,char)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(774,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const char *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(738,32):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,char)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(694,32):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const char *)'
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(33,14):
+      while trying to match the argument list '(std::basic_ostream<char,std::char_traits<char>>, unknown-type)'
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(34,29): error C3861: 'getName': identifier not found
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(34,14): error C2593: 'operator <<' is ambiguous
+  (compiling source file 'Bank%20System.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(486,39):
+      could be 'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_streambuf<char,std::char_traits<char>> *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(454,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(const void *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(436,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long double)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(418,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(double)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(400,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(float)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(382,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned __int64)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(364,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(__int64)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(346,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned long)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(328,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(309,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned int)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(283,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(int)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(264,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned short)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(230,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(short)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(212,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(bool)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(206,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::ios_base &(__cdecl *)(std::ios_base &))'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(200,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ios<char,std::char_traits<char>> &(__cdecl *)(std::basic_ios<char,std::char_traits<char>> &))'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(195,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ostream<char,std::char_traits<char>> &(__cdecl *)(std::basic_ostream<char,std::char_traits<char>> &))'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(1088,32):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const std::error_code &)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(953,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,unsigned char)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(947,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const unsigned char *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(942,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,signed char)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(936,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const signed char *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(819,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,char)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(774,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const char *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(738,32):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,char)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(694,32):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const char *)'
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(34,14):
+      while trying to match the argument list '(std::basic_ostream<char,std::char_traits<char>>, unknown-type)'
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(35,31): error C3861: 'getSalary': identifier not found
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(35,14): error C2593: 'operator <<' is ambiguous
+  (compiling source file 'Bank%20System.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(486,39):
+      could be 'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_streambuf<char,std::char_traits<char>> *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(454,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(const void *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(436,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long double)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(418,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(double)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(400,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(float)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(382,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned __int64)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(364,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(__int64)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(346,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned long)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(328,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(309,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned int)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(283,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(int)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(264,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned short)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(230,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(short)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(212,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(bool)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(206,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::ios_base &(__cdecl *)(std::ios_base &))'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(200,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ios<char,std::char_traits<char>> &(__cdecl *)(std::basic_ios<char,std::char_traits<char>> &))'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(195,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ostream<char,std::char_traits<char>> &(__cdecl *)(std::basic_ostream<char,std::char_traits<char>> &))'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(1088,32):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const std::error_code &)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(953,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,unsigned char)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(947,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const unsigned char *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(942,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,signed char)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(936,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const signed char *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(819,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,char)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(774,31):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const char *)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(738,32):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,char)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\ostream(694,32):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const char *)'
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(35,14):
+      while trying to match the argument list '(std::basic_ostream<char,std::char_traits<char>>, unknown-type)'
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(45,9): error C2065: 'FileManager': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(45,21): error C2146: syntax error: missing ';' before identifier 'fileManager'
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(45,21): error C2065: 'fileManager': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(46,9): error C2065: 'fileManager': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(46,33): error C2065: 'employee': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(70,52): error C2662: 'allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type std::vector<_Ty,_Alloc>::size(void) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(70,42):
+      Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(70,42):
+      Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1871,39):
+      see declaration of 'std::vector<_Ty,_Alloc>::size'
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(70,52):
+      while trying to match the argument list '()'
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(72,26): error C2678: binary '[': no operator found which takes a left-hand operand of type 'std::vector' (or there is no acceptable conversion)
+  (compiling source file 'Bank%20System.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1895,40):
+      could be 'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const'
+          C:\Users\user\source\repos\Bank System\Bank System\Admin.h(72,26):
+          'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(72,26):
+              Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(72,26):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1885,34):
+      or       '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept'
+          C:\Users\user\source\repos\Bank System\Bank System\Admin.h(72,26):
+          '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(72,26):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(72,26):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(72,26):
+      while trying to match the argument list '(std::vector, int)'
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(85,52): error C2662: 'allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type std::vector<_Ty,_Alloc>::size(void) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(85,42):
+      Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(85,42):
+      Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1871,39):
+      see declaration of 'std::vector<_Ty,_Alloc>::size'
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(85,52):
+      while trying to match the argument list '()'
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(87,30): error C2678: binary '[': no operator found which takes a left-hand operand of type 'std::vector' (or there is no acceptable conversion)
+  (compiling source file 'Bank%20System.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1895,40):
+      could be 'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const'
+          C:\Users\user\source\repos\Bank System\Bank System\Admin.h(87,30):
+          'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(87,30):
+              Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(87,30):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1885,34):
+      or       '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept'
+          C:\Users\user\source\repos\Bank System\Bank System\Admin.h(87,30):
+          '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(87,30):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(87,30):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(87,30):
+      while trying to match the argument list '(std::vector, int)'
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(89,30): error C2678: binary '[': no operator found which takes a left-hand operand of type 'std::vector' (or there is no acceptable conversion)
+  (compiling source file 'Bank%20System.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1895,40):
+      could be 'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const'
+          C:\Users\user\source\repos\Bank System\Bank System\Admin.h(89,30):
+          'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(89,30):
+              Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(89,30):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1885,34):
+      or       '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept'
+          C:\Users\user\source\repos\Bank System\Bank System\Admin.h(89,30):
+          '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(89,30):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(89,30):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(89,30):
+      while trying to match the argument list '(std::vector, int)'
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(90,30): error C2678: binary '[': no operator found which takes a left-hand operand of type 'std::vector' (or there is no acceptable conversion)
+  (compiling source file 'Bank%20System.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1895,40):
+      could be 'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const'
+          C:\Users\user\source\repos\Bank System\Bank System\Admin.h(90,30):
+          'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(90,30):
+              Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(90,30):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1885,34):
+      or       '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept'
+          C:\Users\user\source\repos\Bank System\Bank System\Admin.h(90,30):
+          '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(90,30):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(90,30):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(90,30):
+      while trying to match the argument list '(std::vector, int)'
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(91,30): error C2678: binary '[': no operator found which takes a left-hand operand of type 'std::vector' (or there is no acceptable conversion)
+  (compiling source file 'Bank%20System.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1895,40):
+      could be 'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const'
+          C:\Users\user\source\repos\Bank System\Bank System\Admin.h(91,30):
+          'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(91,30):
+              Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(91,30):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1885,34):
+      or       '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept'
+          C:\Users\user\source\repos\Bank System\Bank System\Admin.h(91,30):
+          '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(91,30):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(91,30):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(91,30):
+      while trying to match the argument list '(std::vector, int)'
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(99,52): error C2662: 'allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type std::vector<_Ty,_Alloc>::size(void) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(99,42):
+      Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(99,42):
+      Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1871,39):
+      see declaration of 'std::vector<_Ty,_Alloc>::size'
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(99,52):
+      while trying to match the argument list '()'
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(101,52): error C2678: binary '[': no operator found which takes a left-hand operand of type 'std::vector' (or there is no acceptable conversion)
+  (compiling source file 'Bank%20System.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1895,40):
+      could be 'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const'
+          C:\Users\user\source\repos\Bank System\Bank System\Admin.h(101,52):
+          'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(101,52):
+              Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(101,52):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1885,34):
+      or       '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept'
+          C:\Users\user\source\repos\Bank System\Bank System\Admin.h(101,52):
+          '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(101,52):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\user\source\repos\Bank System\Bank System\Admin.h(101,52):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(101,52):
+      while trying to match the argument list '(std::vector, int)'
+  
+C:\Users\user\source\repos\Bank System\Bank System\Admin.h(101,26): error C2660: 'FilesHelper::saveEmployee': function does not take 1 arguments
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(71,17):
+      see declaration of 'FilesHelper::saveEmployee'
+      C:\Users\user\source\repos\Bank System\Bank System\Admin.h(101,26):
+      while trying to match the argument list '()'
+  
+C:\Users\user\source\repos\Bank System\Bank System\DataSourceInterface.h(13,30): error C2061: syntax error: identifier 'Employee'
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FileManager.h(19,22): error C2061: syntax error: identifier 'Employee'
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FileManager.h(21,35): error C2065: 'obj': undeclared identifier
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\user\source\repos\Bank System\Bank System\FileManager.h(27,22): error C2660: 'FilesHelper::saveAdmin': function does not take 1 arguments
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\user\source\repos\Bank System\Bank System\FilesHelper.h(89,17):
+      see declaration of 'FilesHelper::saveAdmin'
+      C:\Users\user\source\repos\Bank System\Bank System\FileManager.h(27,22):
+      while trying to match the argument list '(Admin)'
+  
